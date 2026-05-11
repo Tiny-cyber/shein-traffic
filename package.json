@@ -1,0 +1,14 @@
+{
+  "name": "shein-skc-traffic",
+  "version": "1.0.0",
+  "description": "SHEIN SKC 商品流量数据提取 - 按分类/系列汇总",
+  "main": "extract.js",
+  "scripts": {
+    "start": "node extract.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.20.0",
+    "xlsx": "^0.18.5"
+  }
+}
